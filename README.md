@@ -1,16 +1,99 @@
-# React + Vite
+# Appversal – Survey Campaign Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based survey campaign builder that allows users to create, customize, and preview interactive surveys through a simple interface.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View Live Application](https://appversal-frontend.vercel.app)
 
-## React Compiler
+## GitHub Repository
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+[Appversal-Frontend](https://github.com/gaurav04082006/Appversal-Frontend)
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Create and manage survey questions.
+- Add, edit, and remove answer options.
+- Customize question titles and descriptions.
+- Configure additional comments.
+- Set conditional navigation between questions.
+- Customize survey appearance and styling.
+- Configure button colors, typography, spacing, and corner radius.
+- Customize the Thank You page.
+- Upload media for the Thank You page.
+- Preview the survey in a mobile-style interface.
+- Share a preview link.
+
+## Technologies Used
+
+- React.js
+- Vite
+- JavaScript
+- CSS
+- HTML
+
+## Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/gaurav04082006/Appversal-Frontend.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd Appversal-Frontend
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+### 5. Build for Production
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+```text
+Appversal-Frontend/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Deployment
+
+The application is deployed using Vercel.
+
+**Live URL:** https://appversal-frontend.vercel.app
+
+## Author
+
+Gaurav Singh
+
+---
+
+This project was developed as a frontend implementation of a survey campaign builder.
